@@ -1,6 +1,6 @@
 # SHBT261_mini_project1
 
-# Caltech-101 Image Classification
+## Caltech-101 Image Classification
 
 Image classification on [Caltech-101](https://data.caltech.edu/records/mzrjq-6wc02) using classical and deep learning approaches.
 
